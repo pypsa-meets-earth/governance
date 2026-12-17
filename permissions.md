@@ -10,7 +10,7 @@ All members of the Discord server follow the Code of Conduct. In addition, the f
 
 - Keep discussions related to open source and open data for energy planning. Use `off-topic` for anything else.
 - Job, funding, and event opportunities related to the energy transition go to `jobs-funding-events`.
-- Be respectful and constructive. Harassment and spam are not tolerated.
+- Be respectful and constructive. Treat others as you would like to be treated; harassment and spam are not tolerated.
 - Use the channel that fits your topic: ask for help in `support`, share your work in `show-off`, and prefer threads for longer discussions.
 - Ask questions in public channels where possible, so that others can benefit from the answers.
 
@@ -40,7 +40,7 @@ Maintenance channels remain restricted to designated individuals, independent of
 | Contributor | Contributor | Write access to the Contributors category; self‑assigned by reacting in the rules channel; project‑ or stream‑specific access may be granted case‑by‑case. |
 | Coordinator | Stream Coordinator | Moderation rights within own stream; access to coordinator channels (if applicable); may create project channels; extended permissions in project‑ or stream‑specific channels possible. |
 | Steering Committee | Steering Committee | Server‑wide moderation rights; access to the moderator‑only channel; may manage channels where needed; access to maintenance channels. |
-| – | Server Admin | Technical administration only (server settings, bots, integrations, role assignment as agreed). Moderation is carried out under the holder's governance role, not the admin role. |
+| – | Server Support | Technical administration only (server settings, bots, integrations, role assignment as agreed). Moderation is carried out under the holder's governance role, not the Server Support role. |
 
 Access to the moderator‑only and maintenance channels is limited to the Steering Committee, stream coordinators and to individuals explicitly granted access.
 Members may additionally self‑assign a time‑zone role (Americas, Africa/Europe, Asia/Oceania) to ease scheduling.

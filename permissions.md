@@ -9,7 +9,7 @@ PyPSA-meets-Earth is an independent research and development initiative aiming t
 All members of the Discord server follow the Code of Conduct. In addition, the following rules apply:
 
 - Keep discussions related to open source and open data for energy planning. Use `off-topic` for anything else.
-- No advertisement or promotion of services or products. Job, funding, and event opportunities related to the energy transition go to `jobs-funding-events`.
+- Job, funding, and event opportunities related to the energy transition go to `jobs-funding-events`.
 - Be respectful and constructive. Harassment and spam are not tolerated.
 - Use the channel that fits your topic: ask for help in `support`, share your work in `show-off`, and prefer threads for longer discussions.
 - Ask questions in public channels where possible, so that others can benefit from the answers.

@@ -38,7 +38,7 @@ Maintenance channels remain restricted to designated individuals, independent of
 | --- | --- | --- |
 | Participant | @everyone | Read and write in the Community category; read access elsewhere; no moderation rights. |
 | Contributor | Contributor | Write access to the Contributors category; self‑assigned by reacting in the rules channel; project‑ or stream‑specific access may be granted case‑by‑case. |
-| Coordinator | Stream Coordinator | Moderation rights within own stream; access to coordinator channels (if applicable); may create project channels; extended permissions in project‑ or stream‑specific channels possible. |
+| Coordinator | Stream Coordinator | Moderation rights within own stream; access to coordinator channels (if applicable); access to the moderator‑only and maintenance channels; may create project channels; extended permissions in project‑ or stream‑specific channels possible. |
 | Steering Committee | Steering Committee | Server‑wide moderation rights; access to the moderator‑only channel; may manage channels where needed; access to maintenance channels. |
 | – | Server Support | Technical administration only (server settings, bots, integrations, role assignment as agreed). Moderation is carried out under the holder's governance role, not the Server Support role. |
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-PyPSA-meets-Earth is a collaborative open source initiative dedicated to building a transparent, inclusive, and reproducible energy system modeling ecosystem, leveraging the PyPSA framework and contributing to the broader scientific and policy discourse around sustainable transitions. This document outlines the rules of and permissions to our communication channels.
+PyPSA-meets-Earth is an independent research and development initiative aiming to make state-of-the-art energy planning tools accessible for any country of the world. This document outlines the rules of and permissions to our communication channels.
 
 ## Server Rules
 

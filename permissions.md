@@ -42,7 +42,7 @@ Maintenance channels remain restricted to designated individuals, independent of
 | Steering Committee | Steering Committee | Server‑wide moderation rights; access to the moderator‑only channel; may manage channels where needed; access to maintenance channels. |
 | – | Server Admin | Technical administration only (server settings, bots, integrations, role assignment as agreed). Moderation is carried out under the holder's governance role, not the admin role. |
 
-Access to the moderator‑only and maintenance channels is limited to the Steering Committee and to individuals explicitly granted access.
+Access to the moderator‑only and maintenance channels is limited to the Steering Committee, stream coordinators and to individuals explicitly granted access.
 Members may additionally self‑assign a time‑zone role (Americas, Africa/Europe, Asia/Oceania) to ease scheduling.
 
 ## Transition

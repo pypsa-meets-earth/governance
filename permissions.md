@@ -6,7 +6,7 @@ PyPSA-meets-Earth is an independent research and development initiative aiming t
 
 ## Server Rules
 
-All members of the Discord server follow the [Code of Conduct](https://lfprojects.org/policies/code-of-conduct/). In addition, the following rules apply:
+All members of the Discord server follow the Code of Conduct. In addition, the following rules apply:
 
 - Keep discussions related to open energy system modelling and the PyPSA ecosystem. Use `off-topic` for anything else.
 - No advertisement or promotion of services or products. Job, funding, and event opportunities related to the energy transition go to `jobs-funding-events`.
